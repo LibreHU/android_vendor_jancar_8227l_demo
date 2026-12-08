@@ -18,19 +18,26 @@ PRODUCT_COPY_FILES += \
     vendor/jancar/8227l_demo/proprietary/lib/libGdmaScalerPipe.so:system/lib/libGdmaScalerPipe.so \
     vendor/jancar/8227l_demo/proprietary/lib/libJpgDecPipe.so:system/lib/libJpgDecPipe.so \
     vendor/jancar/8227l_demo/proprietary/lib/libJpgEncPipe.so:system/lib/libJpgEncPipe.so \
+    vendor/jancar/8227l_demo/proprietary/lib/libMFICoprocessor.so:system/lib/libMFICoprocessor.so \
     vendor/jancar/8227l_demo/proprietary/lib/libSwJpgCodec.so:system/lib/libSwJpgCodec.so \
+    vendor/jancar/8227l_demo/proprietary/lib/libaed.so:system/lib/libaed.so \
     vendor/jancar/8227l_demo/proprietary/lib/libaudiocustparam.so:system/lib/libaudiocustparam.so \
     vendor/jancar/8227l_demo/proprietary/lib/libaudioprimarydevicehalifclient.so:system/lib/libaudioprimarydevicehalifclient.so \
     vendor/jancar/8227l_demo/proprietary/lib/libaudiotoolkit.so:system/lib/libaudiotoolkit.so \
     vendor/jancar/8227l_demo/proprietary/lib/libblisrc.so:system/lib/libblisrc.so \
     vendor/jancar/8227l_demo/proprietary/lib/libcustom_nvram_mtk.so:system/lib/libcustom_nvram_mtk.so \
+    vendor/jancar/8227l_demo/proprietary/lib/libdecrypt_vendor.so:system/lib/libdecrypt_vendor.so \
     vendor/jancar/8227l_demo/proprietary/lib/libmhalImageCodec.so:system/lib/libmhalImageCodec.so \
+    vendor/jancar/8227l_demo/proprietary/lib/libmrdump.so:system/lib/libmrdump.so \
     vendor/jancar/8227l_demo/proprietary/lib/libmtk_drvb_sys.so:system/lib/libmtk_drvb_sys.so \
     vendor/jancar/8227l_demo/proprietary/lib/libnvram_mtk.so:system/lib/libnvram_mtk.so \
     vendor/jancar/8227l_demo/proprietary/lib/libnvram_platform_mtk.so:system/lib/libnvram_platform_mtk.so \
     vendor/jancar/8227l_demo/proprietary/lib/libnvram_sec_mtk.so:system/lib/libnvram_sec_mtk.so \
+    vendor/jancar/8227l_demo/proprietary/lib/libuniversal_utils.so:system/lib/libuniversal_utils.so \
     vendor/jancar/8227l_demo/proprietary/lib/vendor.autochips.hardware.audio@1.0.so:system/lib/vendor.autochips.hardware.audio@1.0.so \
     vendor/jancar/8227l_demo/proprietary/lib/vendor.autochips.hardware.dvr@1.0.so:system/lib/vendor.autochips.hardware.dvr@1.0.so \
+    vendor/jancar/8227l_demo/proprietary/lib/vendor.autochips.hardware.iap@1.0.so:system/lib/vendor.autochips.hardware.iap@1.0.so \
+    vendor/jancar/8227l_demo/proprietary/lib/vendor.autochips.hardware.metalogo@1.0.so:system/lib/vendor.autochips.hardware.metalogo@1.0.so \
     vendor/jancar/8227l_demo/proprietary/lib/vendor.autochips.hardware.usb@1.1.so:system/lib/vendor.autochips.hardware.usb@1.1.so \
     vendor/jancar/8227l_demo/proprietary/lib/vendor.mediatek.hardware.dfps@1.0.so:system/lib/vendor.mediatek.hardware.dfps@1.0.so \
     vendor/jancar/8227l_demo/proprietary/lib/vendor.mediatek.hardware.keymaster_attestation@1.0.so:system/lib/vendor.mediatek.hardware.keymaster_attestation@1.0.so
